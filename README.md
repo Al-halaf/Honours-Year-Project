@@ -74,7 +74,7 @@ The Modified KM-UNet builds on the original KM-UNet with five targeted modificat
 
 The project uses the **CathAction** dataset — a publicly available benchmark for catheter and guidewire segmentation in fluoroscopic X-ray images, comprising 18,758 training images and 4,691 test images with pixel-level annotations.
 
-> 📂 **Dataset link:** `[ADD DATASET LINK HERE]`
+> 📂 **Dataset link:** https://airvlab.github.io/cathaction/
 
 The dataset should be organised as follows:
 
@@ -103,7 +103,7 @@ Dataset/
 
 This project builds upon the KM-UNet architecture by Zhang et al. (2025).
 
-> 🔗 **Original KM-UNet repository:** `[ADD KMUNET GITHUB LINK HERE]`
+> 🔗 **Original KM-UNet repository:** https://github.com/2760613195/KM_UNet
 
 ---
 
@@ -175,18 +175,6 @@ A composite **FocalDice** loss is used to address the severe class imbalance:
 | Modified KM-UNet | 19.0 | 52.6 | 6.4M |
 
 All models operate above the 15–30 FPS threshold required for real-time fluoroscopic guidance.
-
----
-
-## References
-
-- Ronneberger, O., Fischer, P. and Brox, T. (2015) — U-Net
-- Chen, J. et al. (2021) — TransUNet
-- Zhang, Y. et al. (2025) — KM-UNet
-- Zhang, R. (2019) — BlurPool (shift-invariant downsampling)
-- Oktay, O. et al. (2018) — Attention U-Net
-- Lin, T.-Y. et al. (2017) — Focal Loss
-- Huang, B. et al. (2024) — CathAction dataset
 
 ---
 
